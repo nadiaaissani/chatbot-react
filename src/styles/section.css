@@ -34,15 +34,17 @@
 }
 
 .section-btn {
-    background-color: #1f3cff;
-    /* bleu */
+    background: linear-gradient(90deg, #7c5cff, #4dd0e1);
     color: white;
-    padding: 10px 20px;
+    width: 130px;
     border: none;
+    padding: 10px 0;
     border-radius: 8px;
-    cursor: pointer;
+    font-size: 16px;
     font-weight: 600;
-    transition: transform 0.2s, opacity 0.2s;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s;
 }
 
 .section-btn:hover {

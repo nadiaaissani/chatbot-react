@@ -178,7 +178,7 @@ h1 {
 /* Bouton du panier */
 .cart-toggle {
   position: fixed;
-  top: 150px;
+  top: 100px;
   right: 20px;
   background: linear-gradient(90deg, #7c5cff, #4dd0e1);
   color: white;

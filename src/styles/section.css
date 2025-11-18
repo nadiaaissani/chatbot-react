@@ -1,0 +1,51 @@
+.section-wrapper {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    background-color: #f7f7f7;
+    /* gris très clair */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.section-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* pour s’adapter aux petits écrans */
+}
+
+.section-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* espace entre l’icône et le texte */
+}
+
+.icon {
+    font-size: 32px;
+}
+
+.section-info p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.section-btn {
+    background-color: #1f3cff;
+    /* bleu */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.section-btn:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}

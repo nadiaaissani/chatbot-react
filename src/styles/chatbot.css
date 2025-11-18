@@ -1,0 +1,94 @@
+/* Bouton rond flottant */
+.chatbot-floating-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #3a57ff;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+}
+
+/* Fenêtre du chatbot */
+.chatbot-popup {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    height: 420px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+}
+
+.chatbot-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.chatbot-header {
+    background: #3a57ff;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.chatbot-messages {
+    flex: 1;
+    padding: 10px;
+    background: #f7f7f7;
+    overflow-y: auto;
+}
+
+.message {
+    max-width: 80%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.message.user {
+    background: #d6ffd6;
+    align-self: flex-end;
+}
+
+.message.bot {
+    background: #e6e6e6;
+    align-self: flex-start;
+}
+
+.chatbot-input {
+    padding: 10px;
+    display: flex;
+    gap: 5px;
+    background: #fff;
+}
+
+.chatbot-input input {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.chatbot-input button {
+    padding: 8px 12px;
+    background: #3a57ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

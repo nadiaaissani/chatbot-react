@@ -1,0 +1,159 @@
+.footer {
+    background-color: #fff;
+    color: #333;
+    padding: 50px 20px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-top: 1px solid #e5e7eb;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Titres et texte */
+.footer h3,
+.footer h4 {
+    margin-bottom: 15px;
+    color: #3a57ff;
+}
+
+.footer p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Liens rapides */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #3a57ff;
+    text-decoration: none;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.footer-links a:hover {
+    color: #111827;
+    transform: translateX(5px);
+}
+
+/* Social icons */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-icon {
+    font-size: 20px;
+    display: inline-block;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px) scale(1.2);
+    color: #3a57ff;
+}
+
+/* Newsletter */
+.footer-newsletter form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.footer-newsletter input {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    flex: 1 1 150px;
+    transition: box-shadow 0.3s;
+}
+
+.footer-newsletter input:focus {
+    outline: none;
+    box-shadow: 0 0 6px #3a57ff;
+}
+
+.footer-newsletter button {
+    background-color: #3a57ff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.footer-newsletter button:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* === Animations fade-in === */
+.animate {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+}
+
+.footer-about.animate {
+    animation-delay: 0.1s;
+}
+
+.footer-links.animate {
+    animation-delay: 0.2s;
+}
+
+.footer-contact.animate {
+    animation-delay: 0.3s;
+}
+
+.footer-newsletter.animate {
+    animation-delay: 0.4s;
+}
+
+.footer-bottom.animate {
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-newsletter form {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
